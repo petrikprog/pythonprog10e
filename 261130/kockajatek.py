@@ -33,7 +33,6 @@ def gyoztes():
 def jatek():
     adam = 0
     gyorgy = 0
-    dontetlen = 0
     for i in range(5):
         if gyoztes() == "A":
             adam += 1
